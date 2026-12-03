@@ -1,0 +1,19 @@
+{
+  "datos": {
+    "version": "2.1.0",
+    "fecha": "02/12/2026",
+    "resumen": "Versión inicial",
+    "notas": [
+      "Texto oficial de la Ley 32069 y su Reglamento",
+      "Activación por código",
+      "Instalador para Windows con ícono"
+    ],
+    "archivo": "datos-2.1.0.json",
+    "minApp": "2.1.0"
+  },
+  "app": {
+    "version": "2.1.0",
+    "notas": [],
+    "descarga": "https://misael22msa-prog.github.io/ley32069-actualizaciones/descargas/Ley32069_Instalador.zip"
+  }
+}
